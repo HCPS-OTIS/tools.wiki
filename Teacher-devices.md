@@ -14,3 +14,9 @@ In Altiris:
 * Find device in the dropdown with folder EFI, probably FS0:
 * Pick /EFI/Boot/bootx64.efi
 * Save and exit
+
+## Boxlight HDMI not supported
+* Open the Intel Graphics Command Center
+* Select Display on the left
+* Select the Boxlight (probably Display 2)
+* Change the refresh rate until it works
